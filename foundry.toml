@@ -1,0 +1,14 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib"]
+solc = "0.8.30"
+evm_version = "prague"
+optimizer = true
+optimizer_runs = 100
+
+[profile.ci]
+verbosity = 3
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options

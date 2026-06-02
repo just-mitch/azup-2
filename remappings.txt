@@ -1,0 +1,5 @@
+@oz/=lib/openzeppelin-contracts/contracts/
+@aztec/=lib/l1-contracts/src/
+@aztec-blob-lib/=lib/l1-contracts/src/mock/libraries/
+l1-contracts/=lib/l1-contracts/src/
+forge-std/=lib/forge-std/src/
